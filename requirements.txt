@@ -1,0 +1,22 @@
+# Core App
+streamlit
+streamlit-chat  # For a nicer chat interface
+
+# Data Handling
+pandas
+numpy
+matplotlib
+seaborn
+
+# RAG & NLP
+langchain
+chromadb
+sentence-transformers  # For embeddings
+unstructured           # For PDF parsing
+pypdf                  # For PDF parsing
+tiktoken               # For token counting
+
+# Use a much smaller LLM for local execution
+transformers
+accelerate
+bitsandbytes  # For 4-bit quantization to save memory
